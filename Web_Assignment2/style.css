@@ -1,0 +1,68 @@
+﻿body { /*this is the stylesheet, al of this code impacts how every page looks, this code changes how the body of the webpage looks*/
+    font-family: Roboto;
+    margin: 20px;
+    background-image: url("Images/Underwater1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-size: 23px;
+}
+/*this code changes hoiw each box on the page looks*/
+.box {
+    border: 4px solid #333;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #cde4ff;
+    border-radius: 8px;
+}
+
+/*this code changes how the header on each page looks*/
+header {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 10px;
+    background-color: #cde4ff;
+    border-radius: 8px;
+}
+/*this changes how the navbar looks*/
+nav {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-family: Roboto;
+}
+
+    nav a {
+        flex: 1;
+        border: 3px solid #333;
+        padding: 8px;
+        text-align: center;
+        text-decoration: none;
+        color: #000;
+        background-color: #cde4ff;
+        border-radius: 8px;
+        transition: transform 0.2s, background colour 0.2s:
+    }
+
+        nav a:hover { /*this changes how the navbar buttons look when hovering over them*/
+            background-color: #285490;
+            transform: scale(1.06);
+        }
+
+        nav a.active { /*this changes how the navbar buttons look when on the corresponding page*/
+            background-color: #3174d0;
+        }
+
+.gallery { /*this defines how the gallery class looks*/
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+    .gallery img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        display: block;
+        border-radius: 8px;
+    }

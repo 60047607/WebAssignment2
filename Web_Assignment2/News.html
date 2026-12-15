@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News and Events</title>
+
+    <link rel="stylesheet" href="style.css">
+        <!-- stylesheet code -->
+        <style>
+            /*this code turns the page into a grid with 3columns */
+            main {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 10px;
+            }
+
+           /*this code defines the image size for the news articles making them all the same size */
+            main .box img {
+                width: 100%;
+                height: 350px;
+                object-fit: cover;
+                display: block;
+            }
+
+            main .box p {
+                    margin: 0;
+                    padding: 10px;
+            }
+        </style>
+</head>
+<body>
+
+    <!-- this is the code for the navbar -->
+    <header class="box">
+        <h1>News and Events</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="Activites.html">Activites</a>
+        <a href="Training.html">Training</a>
+        <a href="News.html" class="active">News and Events</a>
+        <a href="ContactUs.html">Contact Us</a>
+    </nav>
+
+    <!-- this is the code for the main page -->
+    <main>
+        <div class="box">
+            <img src="Images/PhotoImage.jpg" alt="Image of diver taking pictures">
+            <p>Photography Competition!</p>
+            <p>
+                Members should feel free to join in on the
+                photography competition we are hosting! Send us your best underwater pictures!
+            </p>
+        </div>
+
+        <div class="box">
+            <img src="Images/DivingGear.jpg" alt="Image of diving gear">
+            <p>Equipment Workshop!</p>
+            <p>
+                We are happy to announce that next week we will be having an equipment workshop!
+                all members any amount of training are free to join to find out more about our equipment!
+            </p>
+        </div>
+
+        <div class="box">
+            <img src="Images/SocialClubImage.jpg" alt="Image for the Social Night">
+            <p>Club Social Night!</p>
+            <p>
+                Next week we will be starting our Social Nights! all members of the club are welcome to join
+                for games, music and food!
+            </p>
+        </div>
+
+        <div class="box">
+            <img src="Images/RedXImg.jpg" alt="Red X">
+            <p>Training Lessons Cancelled!</p>
+            <p>
+                Training lessons for the next two days have been cancelled due to unforseen circumstances.
+                we will notify you all when they will be back as normal, we are sorry for the inconvenience!
+            </p>
+        </div>
+
+        <div class="box">
+            <img src="Images/GuestSpeakerImg.jpg" alt="Image of a speaker presenting a powerpoint presentation">
+            <p>Guest Speakers!</p>
+            <p>
+                We have invited two guest speakers to join us this week to falk about their diving experiences and and marine life conservation!
+                All members who would be interested in hearing what they have to say are free to join us this week!
+            </p>
+        </div>
+
+        <div class="box">
+            <img src="Images/DivingTrainingImg.jpg" alt="Image of a diving training lesson">
+            <p>New Training options coming soon!</p>
+            <p>
+                We are looking to expand the current number of training options we offer! This should make the Metropolitan Sub-Aqua Club more
+                appealling to more people. On top of this it will give current members a more varied training experience as they will have more options to choose from.
+            </p>
+        </div>
+    </main>
+</body>
+</html>

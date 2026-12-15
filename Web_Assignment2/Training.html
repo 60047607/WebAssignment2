@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training</title>
+
+    <link rel="stylesheet" href="style.css">
+    <!-- this is the style code  -->
+    <style>
+        main {
+            display: flex;
+            gap: 10px;
+        }
+
+        .column {
+            flex: 1;
+        }
+
+            .column img {
+                width: 100%;
+                height: auto;
+                display: block;
+                margin-bottom: 10px;
+            }
+        main .box img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+        }
+
+        main .box p {
+            margin: 0;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- this is the code for the page itself -->
+    <header class="box">
+        <h1>Training</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="Activites.html">Activites</a>
+        <a href="Training.html" class="active">Training</a>
+        <a href="News.html">News and Events</a>
+        <a href="ContactUs.html">Contact Us</a>
+    </nav>
+
+    <main>
+        <!-- this is the code for the main page -->
+        <div class="column box">
+            <img src="Images/DivingGear.jpg" alt="Image of diving gear">
+            <p>Diving Fundementals!</p>
+            <p>
+                Take part in these training sessons to learn the basics of diving incuding what to expect, what each bit of gear does
+                and how to stay safe while diving!
+            </p>
+            <p>Interesting in starting your diving journey? Conact us to get more details!</p>
+        </div>
+
+        <div class="column box">
+            <img src="Images/DivingTraining1.jpg" alt="Image of divers training ">
+            <p>Intermediate Training!</p>
+            <p>
+                This level of training is aimed at divers who have completed their beginner training and want to further their abilities.
+                Intermediate training helps improve a vareity of the divers skills such as buoyancy control, underwater navigation, communication
+                with diver teammates and knowledge of diving conditions.
+            </p>
+            <p>This level of training should only be completed by divers who have had some form of beginner diving training..</p>
+        </div>
+
+        <div class="column box">
+            <img src="Images/ShipwreckImage2.jpg" alt="Image of a shipwreck">
+            <p>Advanced Training</p>
+            <p>
+                Advanced training is only for experienced divers who wantto expand their knowledge and explore more challenging
+                diving scenarios. This level of training is about developing advanced skills such as advanced dive planning, exploring suitable wreck locations and
+                a deeper understanding of underwater conditions.
+            </p>
+            <p>This training should only be completed by experienced divers.</p>
+        </div>
+    </main>
+
+</body>
+</html>

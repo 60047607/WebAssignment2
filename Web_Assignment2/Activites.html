@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities</title>
+
+    <link rel="stylesheet" href="style.css">
+    <!-- this is the style code  -->
+    <style>
+
+        main {
+            display: flex;
+            gap: 10px;
+        }
+
+        .column {
+            flex: 1;
+        }
+
+            .column img {
+                width: 100%;
+                height: auto;
+                display: block;
+                margin-bottom: 10px;
+            }
+        main .box img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+        }
+
+        main .box p {
+            margin: 0;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- this is the code for the page itself -->
+    <header class="box">
+        <h1>Activities</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="Activites.html" class="active">Activites</a>
+        <a href="Training.html">Training</a>
+        <a href="News.html">News and Events</a>
+        <a href="ContactUs.html">Contact Us</a>
+    </nav>
+
+    <main>
+        <!-- this is the code for the main page -->
+        <div class="column box">
+            <img src="Images/CoralImage1.jpg" alt="Image of a coral reef">
+            <p>Reef Exploration!</p>
+            <p>
+                Join us in trips to explore underwater reefs and discover all sorts of marine life!
+                this gives members the chance to see marine biodiversity and learn about underwater ecosystems!
+            </p>
+            <p>This trip is suitable for newer and less experienced divers.</p>
+        </div>
+
+        <div class="column box">
+            <img src="Images/ShipWreck1.jpg" alt="Image of a shipwreck">
+            <p>Wreck Diving!</p>
+            <p>
+                Explore underwater shipwrecks and discover the history behind them!
+                Members cam see new environments while improving their navigation and exploration skills!
+            </p>
+            <p>This Trip should be performed by more experienced divers.</p>
+        </div>
+
+        <div class="column box">
+            <img src="Images/CleaningImage1.jpg" alt="Image of a diver cleaning a reef">
+            <p>Underwater Clean-Ups!</p>
+            <p>
+                Join us in cleaning up the ocean! We help remove bits of litter from underwater environments.
+                These encourage members to take environmental responsibility  and help protect marine life.
+            </p>
+            <p>This trip is suitable for newer and less experienced divers.</p>
+        </div>
+    </main>
+
+</body>
+</html>

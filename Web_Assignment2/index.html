@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home</title>
+   
+    <link rel="stylesheet" href="style.css"> <!-- this links the stylesheet code to the actual webpages -->
+    <style>
+        /* style defines how the webpage looks and the link above is to the CSS sheet which defines the colour of other features of every page*/
+
+        /* The main page, flex puts the left and right columns beside eachother */
+        main {
+            display: flex;
+            gap: 10px;
+        }
+
+        /* this makes the left column have half the page witht the two text boxes */
+        .left {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        /* this gives the column half the page */
+        .right {
+            flex: 1;
+        }
+
+            /* This makes the image fill its section of the page */
+            .right img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+    </style>
+</head>
+<body>
+
+    <!-- page title box -->
+    <header class="box">
+        <h1>Welcome to Metropolitan Sub-Aqua Club!</h1>
+    </header>
+
+    <!-- links for other pages -->
+    <nav>
+        <a href="index.html" class="active">Home</a> <!-- class active means that a different style will apply to the button while on this page -->
+        <a href="Activites.html">Activites</a>
+        <a href="Training.html">Training</a>
+        <a href="News.html">News and Events</a>
+        <a href="ContactUs.html">Contact Us</a>
+    </nav>
+
+    <!-- main area of the page -->
+    <main>
+        <div class="left">
+            <div class="box">
+                <!-- this is the first texbox on the left -->
+                <p>
+                    Welcome to the Metropolitan Sub-Aqua Club, where adventure meets exploration.
+                    We are a friendly diving club dedicated to bringing people together through a shared passion for the underwater world.
+                    Whether you're an experienced diver or just starting your journey, we offer opportunities to develop your skills,
+                    explore new environments and become part of our diving community.
+                </p>
+                At the Metropolitan Sub-Aqua Club we aim to create informative, unique
+                and valuable diving experiences to people new and old to diving.
+                </p>
+                <p>
+                    We do this by offering a variety of different activities and training programs so that theres always something new and exciting for someone!
+                </p>
+                <object></object>
+            </div>
+            <div class="box">
+                <!-- this is the second text box on the left -->
+                <p>
+                    The activities we offer are for divers with different levels of experience, make sure to reach out
+                    to find out wether you have the required experience and skill. Some of these include:
+                </p>
+                <p>
+                    Underwater Exploration
+                </p>
+                <p>
+                    Wreck Diving
+                </p>
+                <p>
+                    Underwater Conservation
+                </p>
+                <p>
+                    And social events!
+                </p>
+                <p>
+                    Check out our Activities page to see what activities we currently offer!
+                </p>
+
+            </div>
+        </div>
+
+
+        <div class="right box">
+            <!-- this code is for the image gallery box on the right side of the page -->
+            <div class="gallery">
+                <img src="Images/DivingImg2.jpg" alt="3 people diving">
+                <img src="Images/Diving_Img1.jpg" alt="diver near a reef">
+                <img src="Images/Underwater1.jpg" alt="underwater image ith sealife">
+                <img src="Images/Shipwreck1.jpg" alt="Image of a shipwreck">
+            </div>
+        </div>
+    </main>
+</body>
+</html>
